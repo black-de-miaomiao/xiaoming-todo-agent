@@ -40,6 +40,7 @@ test("add：解析优先级与工作量", () => {
   expectAdd("记一下买牛奶，很紧急", { title: "买牛奶", priority: "high" });
   expectAdd("加一条加急的取件", { title: "取件", priority: "high" });
   expectAdd("记一下顺手取个快递", { title: "取个快递", workload: "small" });
+  expectAdd("记一下随手做一下取快递", { title: "做一下取快递", workload: "small" });
   expectAdd("记一下大任务：搬仓库", { title: "搬仓库", workload: "large" });
 });
 
@@ -51,6 +52,9 @@ test("add：不把编号误判成日期", () => {
 test("complete：提取目标关键词", () => {
   const milk = parseIntent("牛奶买好了", now);
   assert.deepEqual(milk, { kind: "complete", query: "牛奶" });
+
+  const bought = parseIntent("牛奶买了", now);
+  assert.deepEqual(bought, { kind: "complete", query: "牛奶" });
 
   const marked = parseIntent("把买牛奶标记为已完成", now);
   assert.deepEqual(marked, { kind: "complete", query: "买牛奶" });

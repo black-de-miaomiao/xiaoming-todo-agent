@@ -46,6 +46,7 @@ const COMPLETE_TRIGGERS = [
   "弄好了",
   "洗好了",
   "买好了",
+  "买了",
   "写完了",
   "结束了",
   "干完了",
@@ -95,7 +96,7 @@ const GENERIC_TARGETS = [
 const TAIL_NOISE = "吧呢啊呀嘛了哈噢哦喔很太蛮挺超";
 
 const PRIORITY_WORDS = ["高优先级", "优先级高", "很紧急", "紧急", "加急", "优先", "很重要", "重要"];
-const WORKLOAD_SMALL_WORDS = ["小任务", "小事", "顺手", "很快", "几分钟"];
+const WORKLOAD_SMALL_WORDS = ["随手", "小任务", "小事", "顺手", "很快", "几分钟"];
 const WORKLOAD_LARGE_WORDS = ["大任务", "费时间", "很花时间", "耗时"];
 
 /** 去掉空白与标点（含句中标点），得到紧凑文本。 */
